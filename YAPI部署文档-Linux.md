@@ -5,3 +5,8 @@
 > mongo>db>2.6;
 > git;
 
+# 2. nodejs安装
+* 敲入安装命令：
+`sudo apt install nodejs`
+* 查看nodejs版本:
+`node -v`
