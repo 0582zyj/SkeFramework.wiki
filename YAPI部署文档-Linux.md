@@ -29,3 +29,35 @@
 
 * 查看nodejs版本:
 > `node -v`
+
+# 3. Mongodb安装
+## 3.1将安装包拷贝内网服务器上，并解压
+> 路径：/usr/local/apps/
+
+> 解压：tar –zxvf mongodb-linux-x86_64-4.0.11.tgz
+
+> 重命名文件夹：mv mongodb-linux-x86_64-4.0.11 mongodb
+
+## 3.2设置环境变量
+
+> export PATH=/usr/local/apps/mongodb/mongodb/bin:$PATH
+
+## 3.3/etc/profile使配置生效
+
+> source /etc/profile
+
+## 3.4创建数据库目录
+MongoDB的数据存储在data目录的db目录下，但是这个目录在安装过程不会自动创建，所以你需要手动创建data目录，并在data目录中创建db目录。
+
+以下实例中我们将data目录创建于根目录下(/)。
+
+注意：/data/db是MongoDB默认的启动的数据库路径(--dbpath)
+
+mkdir –p /data/db
+## 3.5修改mongodb配置文件
+若mongodb无法启动，需要更改配置文件，在mongodb目录下新建etc/mongodb.conf
+
+配置正确的db路径和端口号
+
+## 3.6启动mongodb
+命令：mongo
