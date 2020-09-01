@@ -13,6 +13,8 @@
 > `node -v`
 ### 2.2 离线安装
 * 下载安装包，上传到服务器
+> 下载地址：https://nodejs.org/dist/v12.18.3/node-v12.18.3-linux-x64.tar.xz
+
 > 路径：/usr/local/apps/
 
 > 解压：tar –xvf node-v10.16.0-linux-x64.tar.xz
