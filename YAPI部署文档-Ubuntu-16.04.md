@@ -32,6 +32,8 @@
 
 # 3. Mongodb安装
 ## 3.1将安装包拷贝内网服务器上，并解压
+> 下载地址： https://www.mongodb.com/try/download/community
+
 > 路径：/usr/local/apps/
 
 > 解压：tar –zxvf mongodb-linux-x86_64-4.0.11.tgz
@@ -46,10 +48,14 @@
 
 > source /etc/profile
 
-## 3.4创建数据库目录
+## 3.4创建数据库目录和日志文件
 MongoDB的数据存储在data目录的db目录下，但是这个目录在安装过程不会自动创建，所以你需要手动创建data目录，并在data目录中创建db目录。
 
-以下实例中我们将data目录创建于根目录下(/)。
+除此之外还要为Mongodb配置日志。
+
+> 创建文件：mkdir data 
+
+> 创建日志：touch log
 
 注意：/data/db是MongoDB默认的启动的数据库路径(--dbpath)
 
@@ -60,4 +66,5 @@ mkdir –p /data/db
 配置正确的db路径和端口号
 
 ## 3.6启动mongodb
-命令：mongo
+> 启动命令[要进入bin]：./mongod --dbpath=/usr/local/apps/mongodb/data/ --fork --logpath=/usr/local/apps/mongodb/log
+
