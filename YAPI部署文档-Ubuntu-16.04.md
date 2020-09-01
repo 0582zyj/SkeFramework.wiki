@@ -49,22 +49,12 @@
 > source /etc/profile
 
 ## 3.4创建数据库目录和日志文件
-MongoDB的数据存储在data目录的db目录下，但是这个目录在安装过程不会自动创建，所以你需要手动创建data目录，并在data目录中创建db目录。
-
-除此之外还要为Mongodb配置日志。
-
+MongoDB的数据存储在data目录的db目录下，但是这个目录在安装过程不会自动创建，所以你需要手动创建data目录，并在data目录中创建db目录。除此之外还要为Mongodb配置日志。
 > 创建文件：mkdir data 
 
 > 创建日志：touch log
-
 注意：/data/db是MongoDB默认的启动的数据库路径(--dbpath)
 
-mkdir –p /data/db
-## 3.5修改mongodb配置文件
-若mongodb无法启动，需要更改配置文件，在mongodb目录下新建etc/mongodb.conf
-
-配置正确的db路径和端口号
-
-## 3.6启动mongodb
+## 3.5启动mongodb
 > 启动命令[要进入bin]：./mongod --dbpath=/usr/local/apps/mongodb/data/ --fork --logpath=/usr/local/apps/mongodb/log
 
