@@ -60,3 +60,17 @@ MongoDB的数据存储在data目录的db目录下，但是这个目录在安装�
 ## 3.5启动mongodb
 > 启动命令[要进入bin]：./mongod --dbpath=/usr/local/apps/mongodb/data/ --fork --logpath=/usr/local/apps/mongodb/log
 
+# 4 安装YAPI
+## 4.1 在线安装yapi
+> npm install -g yapi-cli --registry https://registry.npm.taobao.org
+## 4.2 启动Yapi
+>yapi server
+# 5 使用PM2启动YAPI
+## 5.1在线安装PM2
+> npm install –g pm2
+## 5.2启动
+> pm2 start /usr/local/apps/yapi/my-yapi/vendors/server/app.js
+***
+备注：后面是yapi的实际安装路径
+
+结束：至此，yapi已经部署完毕，大家可按照启动提示的地址打开yapi，按照提示进行自动化yapi配置即可。
