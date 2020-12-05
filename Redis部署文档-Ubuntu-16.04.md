@@ -1,9 +1,9 @@
 # 1-环境准备
 * 操作系统：Ubuntu 16.04 64位>
-* Redis安装包 【下载地址】
+* Redis安装包 【下载地址：https://redis.io/download】
 # 2-离线安装
 ## 2.1-下载Redis安装包
-* 打开redis官方网站，建议下载稳定版本(stable)【https://redis.io/download】
+* 打开redis官方网站，建议下载稳定版本(stable)
 ## 2.2-上传安装包到服务器
 * 进入下载的安装包的路径下，并查看安装包 ：
 `使用cd和ls命令： redis-6.0.9.tar.gz`
